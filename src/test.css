@@ -1,0 +1,50 @@
+/* Test CSS */
+body {
+    background: #0a0e1a !important;
+    color: white !important;
+}
+
+.hero {
+    min-height: 100vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #0a0e1a !important;
+    color: white !important;
+    text-align: center !important;
+}
+
+.portfolio-title {
+    font-family: 'Dancing Script', cursive !important;
+    font-size: 8rem !important;
+    color: #00d4ff !important;
+    margin-bottom: 1rem !important;
+}
+
+.name-title {
+    font-size: 2.5rem !important;
+    color: #00d4ff !important;
+    margin-bottom: 2rem !important;
+}
+
+.btn {
+    padding: 15px 35px !important;
+    border: none !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+    font-size: 1rem !important;
+    margin: 10px !important;
+    display: inline-block !important;
+}
+
+.btn-primary {
+    background: #00d4ff !important;
+    color: #ffffff !important;
+}
+
+.btn-secondary {
+    background: transparent !important;
+    color: #00d4ff !important;
+    border: 2px solid #00d4ff !important;
+}

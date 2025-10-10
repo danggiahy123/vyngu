@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Đỗ Bảo Vy</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-circle">Didi</div>
+                <h2>Đỗ Bảo Vy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="experience.html" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <span class="badge-text">Portfolio</span>
+                        <div class="badge-line"></div>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Creative</span>
+                        <span class="title-line highlight">Works</span>
+                    </h1>
+                    <p class="hero-description">
+                        Khám phá những dự án thiết kế và video editing mà tôi đã thực hiện
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">Clients</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="main-visual">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="orbit-visuals">
+                            <div class="orbit-visual orbit-1">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <div class="orbit-visual orbit-2">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="orbit-visual orbit-3">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="orbit-visual orbit-4">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-container">
+                <div class="filter-title">
+                    <h2>Browse Projects</h2>
+                    <p>Select a category to explore my work</p>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <span class="btn-icon"><i class="fas fa-th"></i></span>
+                        <span class="btn-text">All</span>
+                    </button>
+                    <button class="filter-btn" data-filter="design">
+                        <span class="btn-icon"><i class="fas fa-paint-brush"></i></span>
+                        <span class="btn-text">Design</span>
+                    </button>
+                    <button class="filter-btn" data-filter="video">
+                        <span class="btn-icon"><i class="fas fa-video"></i></span>
+                        <span class="btn-text">Video</span>
+                    </button>
+                    <button class="filter-btn" data-filter="photo">
+                        <span class="btn-icon"><i class="fas fa-camera"></i></span>
+                        <span class="btn-text">Photo</span>
+                    </button>
+                    <button class="filter-btn" data-filter="social">
+                        <span class="btn-icon"><i class="fas fa-share-alt"></i></span>
+                        <span class="btn-text">Social</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid-section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Design Projects -->
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon design-icon">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>Logo Design</h3>
+                                    <p>Thiết kế logo cho thương hiệu mới</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal1')">
+                                            <i class="fas fa-eye"></i>
+                                            Xem chi tiết
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Logo Design Collection</h3>
+                            <p>Bộ sưu tập logo cho các thương hiệu khác nhau</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Adobe Illustrator</span>
+                                <span class="tag">Brand Identity</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon design-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>Poster Design</h3>
+                                    <p>Thiết kế poster cho sự kiện</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal2')">
+                                            <i class="fas fa-eye"></i>
+                                            Xem chi tiết
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Event Poster</h3>
+                            <p>Thiết kế poster cho sự kiện âm nhạc</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Print Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Projects -->
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon video-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>TikTok Content</h3>
+                                    <p>Video TikTok viral cho thương hiệu</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal3')">
+                                            <i class="fas fa-play"></i>
+                                            Xem video
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>TikTok Campaign</h3>
+                            <p>Chiến dịch TikTok với 1M+ lượt xem</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">CapCut</span>
+                                <span class="tag">After Effects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="video">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon video-icon">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>Motion Graphics</h3>
+                                    <p>Video animation giải thích sản phẩm</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal4')">
+                                            <i class="fas fa-play"></i>
+                                            Xem video
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Product Video</h3>
+                            <p>Video giới thiệu sản phẩm với animation</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">After Effects</span>
+                                <span class="tag">Animation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photography Projects -->
+                <div class="portfolio-item" data-category="photo">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon photo-icon">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>Event Photography</h3>
+                                    <p>Chụp ảnh sự kiện chuyên nghiệp</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal5')">
+                                            <i class="fas fa-eye"></i>
+                                            Xem ảnh
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Event Photos</h3>
+                            <p>Chụp ảnh sự kiện công ty</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Photography</span>
+                                <span class="tag">Lightroom</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media Projects -->
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <div class="portfolio-icon social-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <div class="portfolio-overlay">
+                                <div class="overlay-content">
+                                    <h3>Social Campaign</h3>
+                                    <p>Chiến dịch social media</p>
+                                    <div class="overlay-buttons">
+                                        <button class="btn-view" onclick="openModal('modal6')">
+                                            <i class="fas fa-eye"></i>
+                                            Xem chi tiết
+                                        </button>
+                                        <a href="#" class="btn-external">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Instagram Campaign</h3>
+                            <p>Chiến dịch Instagram với 50% tăng engagement</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Social Media</span>
+                                <span class="tag">Content</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Modals -->
+    <div class="portfolio-modal" id="modal1">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal('modal1')">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <div class="portfolio-icon design-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h3>Logo Design Collection</h3>
+                    <p>Bộ sưu tập logo cho các thương hiệu khác nhau</p>
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>2024</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-user"></i>
+                            <span>StartupXYZ</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-tag"></i>
+                            <span>Brand Identity</span>
+                        </div>
+                    </div>
+                    <div class="modal-tags">
+                        <span class="tag">Adobe Illustrator</span>
+                        <span class="tag">Brand Identity</span>
+                        <span class="tag">Logo Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Đỗ Bảo Vy. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Portfolio filtering
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const filterValue = this.getAttribute('data-filter');
+
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            item.style.animation = 'fadeInUp 0.6s ease';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+
+        // Modal functions
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('portfolio-modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

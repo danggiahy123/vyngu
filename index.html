@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỗ Bảo Vy - Designer & Video Editor</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-circle">Didi</div>
+                <h2>Đỗ Bảo Vy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="experience.html" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Top 5 FPT Polytechnic</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Xin chào, tôi là <span class="highlight">Đỗ Bảo Vy</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Designer & Video Editor chuyên nghiệp</h2>
+                    <p class="hero-description">
+                        Với hơn 3 năm kinh nghiệm trong lĩnh vực thiết kế đồ họa và chỉnh sửa video, 
+                        tôi chuyên tạo ra những sản phẩm sáng tạo và chất lượng cao cho các thương hiệu 
+                        và dự án truyền thông đa phương tiện.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="contact.html" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Liên hệ ngay
+                        </a>
+                        <a href="about.html" class="btn btn-secondary">
+                            <i class="fas fa-user"></i>
+                            Tìm hiểu thêm
+                        </a>
+                        <a href="#" class="btn btn-outline" onclick="downloadCV()">
+                            <i class="fas fa-download"></i>
+                            Tải CV
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Năm kinh nghiệm</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Dự án hoàn thành</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">Công ty hợp tác</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-container">
+                        <div class="profile-image">
+                            <img src="vy.png" alt="Đỗ Bảo Vy">
+                        </div>
+                        <div class="floating-elements">
+                            <div class="floating-icon icon-1">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="floating-icon icon-2">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="floating-icon icon-3">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="floating-icon icon-4">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info Section -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Học vấn</h3>
+                        <p>FPT Polytechnic</p>
+                        <span>Truyền thông đa phương tiện</span>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Vị trí hiện tại</h3>
+                        <p>Designer & Video Editor</p>
+                        <span>Công ty TNHH Flexcom</span>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Địa điểm</h3>
+                        <p>TP. Hồ Chí Minh</p>
+                        <span>Quận 12</span>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Liên hệ</h3>
+                        <p>dobaovy6792@gmail.com</p>
+                        <span>0866506792</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Dịch vụ của tôi</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Thiết kế đồ họa</h3>
+                    <p>Logo, Poster, Banner, Brand Identity và các sản phẩm truyền thông sáng tạo</p>
+                    <ul class="service-features">
+                        <li>Adobe Illustrator</li>
+                        <li>Adobe Photoshop</li>
+                        <li>Adobe InDesign</li>
+                        <li>Brand Design</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Editing</h3>
+                    <p>Chỉnh sửa video chuyên nghiệp, Motion Graphics và sản xuất nội dung TikTok</p>
+                    <ul class="service-features">
+                        <li>Adobe After Effects</li>
+                        <li>Adobe Premiere Pro</li>
+                        <li>Capcut</li>
+                        <li>TikTok Content</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Chụp ảnh sự kiện, chỉnh màu và retouch ảnh chuyên nghiệp</p>
+                    <ul class="service-features">
+                        <li>Event Photography</li>
+                        <li>Photo Editing</li>
+                        <li>Color Correction</li>
+                        <li>Lightroom</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Quản lý fanpage, tạo nội dung và chiến dịch marketing trên các nền tảng</p>
+                    <ul class="service-features">
+                        <li>Fanpage Management</li>
+                        <li>Content Creation</li>
+                        <li>Social Media Strategy</li>
+                        <li>Community Building</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="skills-preview">
+        <div class="container">
+            <h2 class="section-title">Kỹ năng chuyên môn</h2>
+            <div class="skills-showcase">
+                <div class="skill-category">
+                    <h3>Adobe Creative Suite</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Illustrator</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Photoshop</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">After Effects</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Premiere Pro</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Video & Social Media</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Capcut</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TikTok Editing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Social Media</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Content Creation</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-cta">
+                <a href="skills.html" class="btn btn-outline">
+                    <i class="fas fa-arrow-right"></i>
+                    Xem tất cả kỹ năng
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Khách hàng nói gì về tôi</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Vy là một designer rất tài năng và chuyên nghiệp. Cô ấy luôn lắng nghe ý kiến của khách hàng và tạo ra những sản phẩm vượt ngoài mong đợi. Tôi rất hài lòng với dịch vụ của Vy."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://via.placeholder.com/60x60/00d4ff/ffffff?text=KH" alt="Khách hàng">
+                        </div>
+                        <div class="author-info">
+                            <h4>Nguyễn Văn A</h4>
+                            <span>Giám đốc Marketing - Công ty ABC</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Video TikTok mà Vy làm cho chúng tôi đã đạt được hơn 1 triệu lượt xem! Cô ấy hiểu rất rõ về xu hướng và tạo ra nội dung thu hút. Tôi sẽ tiếp tục hợp tác với Vy."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://via.placeholder.com/60x60/ff6b6b/ffffff?text=KH" alt="Khách hàng">
+                        </div>
+                        <div class="author-info">
+                            <h4>Trần Thị B</h4>
+                            <span>Founder - Startup XYZ</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Thiết kế logo và bộ nhận diện thương hiệu mà Vy tạo ra cho chúng tôi thật sự ấn tượng. Cô ấy có con mắt thẩm mỹ tốt và khả năng sáng tạo tuyệt vời. Rất recommend!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://via.placeholder.com/60x60/4ecdc4/ffffff?text=KH" alt="Khách hàng">
+                        </div>
+                        <div class="author-info">
+                            <h4>Lê Văn C</h4>
+                            <span>CEO - Công ty DEF</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Sẵn sàng tạo ra những điều tuyệt vời?</h2>
+                <p>Hãy liên hệ với tôi để thảo luận về dự án của bạn và cùng nhau tạo ra những sản phẩm sáng tạo, chất lượng cao.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Bắt đầu dự án
+                    </a>
+                        <a href="portfolio.html" class="btn btn-secondary btn-large">
+                            <i class="fas fa-eye"></i>
+                            Xem portfolio
+                        </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Download Modal -->
+    <div class="cv-modal" id="cvModal">
+        <div class="cv-modal-content">
+            <span class="cv-modal-close" onclick="closeCVModal()">&times;</span>
+            <h2>Tải CV của tôi</h2>
+            <p>Chọn định dạng CV bạn muốn tải về</p>
+            <div class="cv-download-options">
+                <a href="#" class="cv-download-btn" onclick="downloadCVFile('pdf')">
+                    <i class="fas fa-file-pdf"></i>
+                    Tải CV PDF
+                </a>
+                <a href="#" class="cv-download-btn secondary" onclick="downloadCVFile('docx')">
+                    <i class="fas fa-file-word"></i>
+                    Tải CV Word
+                </a>
+                <a href="#" class="cv-download-btn secondary" onclick="viewCVOnline()">
+                    <i class="fas fa-eye"></i>
+                    Xem CV Online
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo-circle">Didi</div>
+                        <h3>Đỗ Bảo Vy</h3>
+                    </div>
+                    <p>Designer & Video Editor chuyên nghiệp với hơn 3 năm kinh nghiệm trong lĩnh vực thiết kế đồ họa và chỉnh sửa video.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Trang</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="experience.html">Experience</a></li>
+                            <li><a href="skills.html">Skills</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Dịch vụ</h4>
+                        <ul>
+                            <li><a href="#">Thiết kế đồ họa</a></li>
+                            <li><a href="#">Video Editing</a></li>
+                            <li><a href="#">Photography</a></li>
+                            <li><a href="#">Social Media</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Liên hệ</h4>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> dobaovy6792@gmail.com</li>
+                            <li><i class="fas fa-phone"></i> 0866506792</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Quận 12, TP.HCM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Đỗ Bảo Vy. Tất cả quyền được bảo lưu.</p>
+                <p>Được tạo với ❤️ và JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
